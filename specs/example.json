@@ -1,0 +1,7 @@
+{
+  "palette": {"background": "#2E2230", "text": "#FFF6EC", "accent": "#E8772E"},
+  "languages": {
+    "en": {"lines": ["YOUR IDEA,", "YOUR BRAND"], "accent": "BRAND"},
+    "fr": {"lines": ["VOTRE IDÉE,", "VOTRE MARQUE"], "accent": "MARQUE"}
+  }
+}

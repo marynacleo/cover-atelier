@@ -1,0 +1,6 @@
+{
+  "name": "example",
+  "reference_faces": [],
+  "reference_crop": null,
+  "rules": "Photos 2 and onwards (if any) show the same person: use them as identity references for the face only. Keep the person unmistakably recognisable: exact face shape, nose, eyes, mouth, hairline, hair, age, skin tone, outfit. Retouch like a professional cover photographer: soft diffuse flattering light, even skin with natural texture, bright sharp eyes looking at the camera with a warm confident expression. Skin must be matte: no shine, no specular highlights on forehead, nose or cheeks. Do not add wrinkles, pores or age marks that are not in the source, and do not remove characteristic features unless the profile says so. Hair colour and style come only from photo 1."
+}

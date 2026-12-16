@@ -1,0 +1,11 @@
+models/*.onnx
+fonts/*.ttf
+fonts/*.otf
+out/
+*.log
+*.prompt.txt
+_ref_*.jpg
+__pycache__/
+.venv/
+private/
+PROJECT.md

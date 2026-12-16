@@ -1,0 +1,7 @@
+Cover Atelier
+Copyright 2026 MariCleo Studio, MIT License (see LICENSE)
+
+Third-party components are not bundled. When you download them yourself:
+- YuNet face detector (opencv_zoo), MIT licence.
+- SFace face recognizer (opencv_zoo), Apache-2.0 licence.
+- Jost typeface (optional), SIL Open Font License 1.1.
